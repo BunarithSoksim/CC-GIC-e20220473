@@ -2,8 +2,8 @@
 
 - **Student name:** Bunarith Soksim
 - **Student ID:** e20220473
-- **Learner Lab user name:** Soksim
-- **Date completed:** 03 december 2026
+- **Learner Lab user name:** voclabs/user4518487=Soksim
+- **Date completed:** 2026-12-03
 
 ## 1. Custom VPC, Subnets & Route Table
 
@@ -36,4 +36,4 @@
 
 ## Clean-Up Confirmation
 
-- [ ] `web-ec2`, `tester-ec2`, `custom-nacl`, `web-sg`, `tester-sg`, `nacl-igw`, and `nacl-vpc` deleted.
+- [x] `web-ec2`, `tester-ec2`, `custom-nacl`, `web-sg`, `tester-sg`, `nacl-igw`, and `nacl-vpc` deleted.
